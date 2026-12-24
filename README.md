@@ -22,8 +22,15 @@ Xie 的地震預測與地球科學研究精選 repo（私人）。只放程式�
 - `results/` 小型結果表：A train_results.json、power_analysis.csv；hisevent_xcheck（126/126 對拍）；cwa_1604-1900（公開表擷取）；C-alt calt_results.json、calt_grids.npz（見 results/README.md 出處與授權）
 - `src/` 研究本體程式：55_proposal_a_power.py、56_proposal_a_pipeline.py、57_hisevent_xcheck.py、58_c-alt_gnss.py、59_c_alt_null.py
 
+## 內容索引（2026-12-25 第二批上傳，依 _21 裁決）
+- `specs/`：2026-12-22_codex_09_擴格點與穩健性規格.md（危害線；檢定前寫死）
+- `reports/`：05–15 危害模型對帳系列報告（05／06／07 ×3／08／10／11／11-1～11-5／12，2026-12-22；13／14／15，2026-12-23）；17-1 entropy-AMR-Z 複現與凍結規格草案（AMR/RTL 不入對外材料之精神適用：本 repo 私人，不對外引用 AMR-Z 數字）
+- `src/`：scripts 核心腳本（危害線）：catalog 建立與稽核（build_clean_catalog／audit_catalog）、clean baseline（run_clean_baseline）、v2 prereg 凍結與消融（finalize_v2_preregistration／run_v2_ablation）、背景校準（refresh_bg_calibration）、週次預測卡（generate_weekly_forecast_card）、站台匯出（export_v2_for_site／export_app_snapshot／upgrade_app_to_v2）、超參比較（compare_combinations／quick_combos／compare_fault_sigma／extreme_quick）、評估（eval_cl_etas／eval_direct_cl／eval_post_mainshock／evaluate_pycsep）、自檢與檢核（check_report）、風暴過濾 b3（run_storm_filtered_b3）、track2 前震（run_track2_foreshock）；另 src/catalog_matching/（backtest_cwa_gdms／backtest_cwa_usgs＋README）
+- 不收：`.bak_*` 備份、`archive/`、`maintenance/`、`results/`（catalog_matching 輸出 CSV）、雨壓 review、rumor/misinformation 系列、PowerShell 匯入工具、舊 hazard 產物、tem_hisevent.pdf
+
 ## 已知限制（閱讀前必讀）
 - A 之 ETAS null 與 C-alt 合成 null **尚未完成**（19-1／19-2 為進行中紀錄）；閥值與門檻結論以完成後之報告為準。
 - C-alt train 相關為「研究原型／train 大尺度共變／無特異性證據」，**不得**以 az-null p=0.001 宣稱訊號；不宣稱預測能力。
 - 原始大資料不在本 repo：Events 依 `events.parquet`（破專題 `pipeline/data/`）取得；GNSS 連續觀測 zip（151 MB，Zenodo DOI 10.5281/zenodo.23487069，CC BY 4.0，MD5 15abb1139859f202ed20c52d42240b95）以連結代替。
-- 危害模型線（2026-12-22～23 系列）與舊 hazard 產物**未入庫**，待裁決。
+- 危害模型線報告已於第二批入庫（2026-12-22～23 系列）；舊 hazard 產物（clean_baseline／v2_ablation／prospective_cards／human_vs_ai_arena 等，部分數字受後續審計質疑）**仍未入庫**，依 _21 不收。
+- 危害線本體程式（pipeline/src/06_hazard_model.py 等與 app/hazard_core.py 等）不在 `scripts/` 範圍，本批未收；是否入庫待 Xie 指示。
