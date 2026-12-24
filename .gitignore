@@ -1,0 +1,7 @@
+*.parquet
+*.h5
+*.nc
+*.sac
+*.zip
+.env
+__pycache__/
