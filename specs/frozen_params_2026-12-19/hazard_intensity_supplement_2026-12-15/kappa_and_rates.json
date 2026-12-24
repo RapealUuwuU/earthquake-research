@@ -1,0 +1,106 @@
+{
+ "kappa": {
+  "value": 1.7898613115402993,
+  "value_in_params_rounded": 1.7899,
+  "kappa_bg_separate": 1.8817751778441218,
+  "train": [
+   "1995-01-01",
+   "2015-01-01"
+  ],
+  "formula_total_events": "P = 1 - exp(-N/kappa)（bird hazard_core.probability；kappa=1 即 Poisson）",
+  "estimation": "app/probability_calibration.py: Bernoulli MLE，訓練期 1995-2014 每日 UTC00:00、20 縣市點、M4/5/6 × T1/3/7/30 × R25/50/100km",
+  "test_overall_2015plus": {
+   "n_rows": 3067200,
+   "obs": 0.08254531820552947,
+   "full_poisson_mean": 0.11443741452667042,
+   "full_poisson_logloss": 0.16257645286747605,
+   "full_poisson_brier": 0.04718358797158211,
+   "full_kappa_mean": 0.08065072078447948,
+   "full_kappa_logloss": 0.14910844169296356,
+   "full_kappa_brier": 0.0434988850731883,
+   "bg_poisson_mean": 0.12781046675572022,
+   "bg_poisson_logloss": 0.18548908793360172,
+   "bg_poisson_brier": 0.05365783376802494,
+   "bg_kappa_mean": 0.09012959834164945,
+   "bg_kappa_logloss": 0.16046060886606262,
+   "bg_kappa_brier": 0.046845926280647064
+  },
+  "thinned_process_mainline": "查無：主線 app 僅總事件數公式，無逐事件 p_cond 套法",
+  "thinned_process_prototype": "震度層原型分支 .claude/worktrees/great-heisenberg-eae6cd/pipeline/src/intensity/hazard.py:14-16,189 有 p_eff = p/(1+(kappa-1)p)，Lambda_eff = sum(mu_i * p_eff_i)，P=1-exp(-Lambda_eff)（非主線，未合併）"
+ },
+ "b_value": {
+  "params_b": 1.052534371436061,
+  "replicated_b": 1.052534371436061,
+  "n_MLge4p5_train_in_grid": 6024,
+  "train_end_used": "2026-09-30",
+  "bin_width_used": 0.01,
+  "analytic_SE_b_over_sqrt_n": 0.013561065243809694,
+  "bootstrap_2000_seed42_SE": 0.014268818950957244,
+  "bootstrap_95pct_CI": [
+   1.0243658658734545,
+   1.0820558185282916
+  ],
+  "note": "bootstrap 為本次補算（程式庫無既有 b bootstrap）；解析 SE 為 Aki-Utsu 近似"
+ },
+ "rates": {
+  "ML>=5.5": {
+   "historical_count_in_grid_1990_to_catalog_end": 568,
+   "historical_rate_per_year": 15.386931691759996,
+   "model_rate_per_year_formal_2026-12-03_30d_annualized": 5.691036134771098,
+   "model_rate_per_year_live_2026-12-13_30d_annualized": 5.66234146117068
+  },
+  "ML>=6.0": {
+   "historical_count_in_grid_1990_to_catalog_end": 194,
+   "historical_rate_per_year": 5.255395683453238,
+   "model_rate_per_year_formal_2026-12-03_30d_annualized": 1.6940419372909863,
+   "model_rate_per_year_live_2026-12-13_30d_annualized": 1.6855004381149419
+  },
+  "ML>=6.5": {
+   "historical_count_in_grid_1990_to_catalog_end": 51,
+   "historical_rate_per_year": 1.3815730920418305,
+   "model_rate_per_year_formal_2026-12-03_30d_annualized": 0.5042628472813282,
+   "model_rate_per_year_live_2026-12-13_30d_annualized": 0.5017203124126514
+  },
+  "ML>=7.0": {
+   "historical_count_in_grid_1990_to_catalog_end": 9,
+   "historical_rate_per_year": 0.24380701624267598,
+   "model_rate_per_year_formal_2026-12-03_30d_annualized": 0.15010314299237684,
+   "model_rate_per_year_live_2026-12-13_30d_annualized": 0.14934631056457917
+  }
+ },
+ "years_full_catalog": 36.91444216290212,
+ "backtest_rows_M5_M6": [
+  {
+   "m": 5.0,
+   "horizon_days": 7.0,
+   "n_events": 812,
+   "n_ratio_full": 0.43454786385396277,
+   "n_ratio_uncalibrated": 0.34622373450544597,
+   "base_rate": 0.0016109324758842444
+  },
+  {
+   "m": 6.0,
+   "horizon_days": 7.0,
+   "n_events": 77,
+   "n_ratio_full": 0.40603975027118333,
+   "n_ratio_uncalibrated": 0.3235100443245816,
+   "base_rate": 0.00019292604501607716
+  },
+  {
+   "m": 5.0,
+   "horizon_days": 30.0,
+   "n_events": 710,
+   "n_ratio_full": 0.42457781921358295,
+   "n_ratio_uncalibrated": 0.28180201329011334,
+   "base_rate": 0.006387096774193549
+  },
+  {
+   "m": 6.0,
+   "horizon_days": 30.0,
+   "n_events": 69,
+   "n_ratio_full": 0.3871080374308938,
+   "n_ratio_uncalibrated": 0.2569324617825455,
+   "base_rate": 0.0008387096774193549
+  }
+ ]
+}

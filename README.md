@@ -28,9 +28,14 @@ Xie 的地震預測與地球科學研究精選 repo（私人）。只放程式�
 - `src/`：scripts 核心腳本（危害線）：catalog 建立與稽核（build_clean_catalog／audit_catalog）、clean baseline（run_clean_baseline）、v2 prereg 凍結與消融（finalize_v2_preregistration／run_v2_ablation）、背景校準（refresh_bg_calibration）、週次預測卡（generate_weekly_forecast_card）、站台匯出（export_v2_for_site／export_app_snapshot／upgrade_app_to_v2）、超參比較（compare_combinations／quick_combos／compare_fault_sigma／extreme_quick）、評估（eval_cl_etas／eval_direct_cl／eval_post_mainshock／evaluate_pycsep）、自檢與檢核（check_report）、風暴過濾 b3（run_storm_filtered_b3）、track2 前震（run_track2_foreshock）；另 src/catalog_matching/（backtest_cwa_gdms／backtest_cwa_usgs＋README）
 - 不收：`.bak_*` 備份、`archive/`、`maintenance/`、`results/`（catalog_matching 輸出 CSV）、雨壓 review、rumor/misinformation 系列、PowerShell 匯入工具、舊 hazard 產物、tem_hisevent.pdf
 
+## 內容索引（2026-12-25 第三批上傳，依 _22 裁決）
+- 危害線本體程式入庫（`src/` 下依原相對路徑）：`pipeline/src/`（06_hazard_model、08_mainshock_response、32_folk_f1c_v12、49_expanded_grid、safe_console）、`pipeline/src/eqforecast/` 全套（hazard／cl_etas／cl_direct／config／coulomb／decluster／dispersion／features／fix／grid／metrics／models／modifier／precursor／report／spatial_autocorr／splits／targets／tides／update_hazard／__init__；排除 hazard_tmp.py 暫存副本）、`app/`（hazard_core／probability_calibration／live_update／export_base_model／export_parity／export_etas_parity／forecast_card）、`pipeline/tests/`（test_hazard／test_hazard_backtest／test_live_update／test_export_base_model／test_forecast_card）、`docs/`（talk_1209／hualien_0403_story 之 make_figures.py）
+- 危害線凍結 params（`specs/frozen_params_2026-12-19/`，原樣 byte-copy、附 PROVENANCE.md 出處註記）：κ 相關 JSON ×10（hazard_dedup_v2 ×3、kappa_dedup、kappa_base/params、kappa_out/kappa、kappa_and_rates、hazard_intensity_supplement live/params、hazard_v12_early_handover/params_original）
+- 排除：`.bak_*`／`.backup`／`hazard_tmp.py` 等暫存；app/data*.csv|parquet（資料非程式）；folk 系列（32 除外）；grid runner（grid_search_early／run_grid_search／run_quick_grid）；07_hazard_precursor／08_mainshock_response_mod 等未在信中點名之變體
+
 ## 已知限制（閱讀前必讀）
 - A 之 ETAS null 與 C-alt 合成 null **尚未完成**（19-1／19-2 為進行中紀錄）；閥值與門檻結論以完成後之報告為準。
 - C-alt train 相關為「研究原型／train 大尺度共變／無特異性證據」，**不得**以 az-null p=0.001 宣稱訊號；不宣稱預測能力。
 - 原始大資料不在本 repo：Events 依 `events.parquet`（破專題 `pipeline/data/`）取得；GNSS 連續觀測 zip（151 MB，Zenodo DOI 10.5281/zenodo.23487069，CC BY 4.0，MD5 15abb1139859f202ed20c52d42240b95）以連結代替。
 - 危害模型線報告已於第二批入庫（2026-12-22～23 系列）；舊 hazard 產物（clean_baseline／v2_ablation／prospective_cards／human_vs_ai_arena 等，部分數字受後續審計質疑）**仍未入庫**，依 _21 不收。
-- 危害線本體程式（pipeline/src/06_hazard_model.py 等與 app/hazard_core.py 等）不在 `scripts/` 範圍，本批未收；是否入庫待 Xie 指示。
+- 危害線本體程式與凍結 params 已於第三批入庫（_22）；入庫僅為保存研究紀錄，不代表對任何數字背書；部分數字受後續審計質疑。
