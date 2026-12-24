@@ -1,0 +1,5260 @@
+{
+ "mainshocks_masked_80km": [
+  [
+   "2010-03-04",
+   22.9692,
+   120.7067,
+   6.42
+  ],
+  [
+   "2012-06-09",
+   24.459,
+   122.3068,
+   6.62
+  ],
+  [
+   "2013-06-02",
+   23.8615,
+   120.9742,
+   6.48
+  ],
+  [
+   "2013-10-31",
+   23.5662,
+   121.3485,
+   6.42
+  ],
+  [
+   "2014-12-10",
+   25.4492,
+   122.607,
+   6.7
+  ],
+  [
+   "2016-02-05",
+   22.922,
+   120.5438,
+   6.6
+  ],
+  [
+   "2016-05-31",
+   25.492,
+   122.6827,
+   6.91
+  ]
+ ],
+ "station_mask_records": [
+  {
+   "station": "AKND",
+   "mainshock": "2010-03-04",
+   "masked_days": 705
+  },
+  {
+   "station": "AKND",
+   "mainshock": "2016-02-05",
+   "masked_days": 645
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2010-03-04",
+   "masked_days": 702
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2013-10-31",
+   "masked_days": 685
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2016-02-05",
+   "masked_days": 657
+  },
+  {
+   "station": "BANP",
+   "mainshock": "2010-03-04",
+   "masked_days": 518
+  },
+  {
+   "station": "BANP",
+   "mainshock": "2016-02-05",
+   "masked_days": 663
+  },
+  {
+   "station": "BDES",
+   "mainshock": "2010-03-04",
+   "masked_days": 696
+  },
+  {
+   "station": "BDES",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "BIMO",
+   "mainshock": "2016-02-05",
+   "masked_days": 671
+  },
+  {
+   "station": "BKBL",
+   "mainshock": "2010-03-04",
+   "masked_days": 690
+  },
+  {
+   "station": "BKBL",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "BLOW",
+   "mainshock": "2013-06-02",
+   "masked_days": 662
+  },
+  {
+   "station": "BLOW",
+   "mainshock": "2013-10-31",
+   "masked_days": 678
+  },
+  {
+   "station": "BYRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 622
+  },
+  {
+   "station": "BYRS",
+   "mainshock": "2016-02-05",
+   "masked_days": 399
+  },
+  {
+   "station": "C001",
+   "mainshock": "2010-03-04",
+   "masked_days": 633
+  },
+  {
+   "station": "C001",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "C001",
+   "mainshock": "2013-10-31",
+   "masked_days": 719
+  },
+  {
+   "station": "C001",
+   "mainshock": "2016-02-05",
+   "masked_days": 659
+  },
+  {
+   "station": "C002",
+   "mainshock": "2010-03-04",
+   "masked_days": 657
+  },
+  {
+   "station": "C002",
+   "mainshock": "2013-06-02",
+   "masked_days": 515
+  },
+  {
+   "station": "C002",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "CAOT",
+   "mainshock": "2013-06-02",
+   "masked_days": 718
+  },
+  {
+   "station": "CHEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 725
+  },
+  {
+   "station": "CHEN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "CHGO",
+   "mainshock": "2010-03-04",
+   "masked_days": 724
+  },
+  {
+   "station": "CHGO",
+   "mainshock": "2013-10-31",
+   "masked_days": 681
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2010-03-04",
+   "masked_days": 600
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2013-06-02",
+   "masked_days": 712
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2016-02-05",
+   "masked_days": 628
+  },
+  {
+   "station": "CHIE",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "CHIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "CHIU",
+   "mainshock": "2013-06-02",
+   "masked_days": 655
+  },
+  {
+   "station": "CHIU",
+   "mainshock": "2013-10-31",
+   "masked_days": 546
+  },
+  {
+   "station": "CHKU",
+   "mainshock": "2010-03-04",
+   "masked_days": 624
+  },
+  {
+   "station": "CHKU",
+   "mainshock": "2016-02-05",
+   "masked_days": 688
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2012-06-09",
+   "masked_days": 611
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2013-06-02",
+   "masked_days": 645
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "CHSG",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2010-03-04",
+   "masked_days": 592
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2013-06-02",
+   "masked_days": 667
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2013-10-31",
+   "masked_days": 673
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2013-10-31",
+   "masked_days": 550
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "CHUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "CHUN",
+   "mainshock": "2013-10-31",
+   "masked_days": 686
+  },
+  {
+   "station": "CHYI",
+   "mainshock": "2010-03-04",
+   "masked_days": 676
+  },
+  {
+   "station": "CHYI",
+   "mainshock": "2016-02-05",
+   "masked_days": 625
+  },
+  {
+   "station": "CISH",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "CISH",
+   "mainshock": "2016-02-05",
+   "masked_days": 664
+  },
+  {
+   "station": "CKSV",
+   "mainshock": "2010-03-04",
+   "masked_days": 200
+  },
+  {
+   "station": "CKSV",
+   "mainshock": "2016-02-05",
+   "masked_days": 682
+  },
+  {
+   "station": "CLON",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "CLON",
+   "mainshock": "2016-02-05",
+   "masked_days": 690
+  },
+  {
+   "station": "CTOU",
+   "mainshock": "2010-03-04",
+   "masked_days": 689
+  },
+  {
+   "station": "CTOU",
+   "mainshock": "2016-02-05",
+   "masked_days": 647
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "DAHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "DAJN",
+   "mainshock": "2010-03-04",
+   "masked_days": 683
+  },
+  {
+   "station": "DAJN",
+   "mainshock": "2016-02-05",
+   "masked_days": 682
+  },
+  {
+   "station": "DALO",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "DANI",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "DASU",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "DAWU",
+   "mainshock": "2010-03-04",
+   "masked_days": 716
+  },
+  {
+   "station": "DAWU",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2013-10-31",
+   "masked_days": 665
+  },
+  {
+   "station": "DJES",
+   "mainshock": "2010-03-04",
+   "masked_days": 13
+  },
+  {
+   "station": "DJES",
+   "mainshock": "2016-02-05",
+   "masked_days": 656
+  },
+  {
+   "station": "DNAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 690
+  },
+  {
+   "station": "DNFU",
+   "mainshock": "2013-06-02",
+   "masked_days": 726
+  },
+  {
+   "station": "DNFU",
+   "mainshock": "2013-10-31",
+   "masked_days": 727
+  },
+  {
+   "station": "DONA",
+   "mainshock": "2010-03-04",
+   "masked_days": 579
+  },
+  {
+   "station": "DONA",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "DOSH",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "DPIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "DPIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "DSIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 708
+  },
+  {
+   "station": "DSIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "DULI",
+   "mainshock": "2010-03-04",
+   "masked_days": 503
+  },
+  {
+   "station": "DULI",
+   "mainshock": "2013-10-31",
+   "masked_days": 621
+  },
+  {
+   "station": "ERLN",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2010-03-04",
+   "masked_days": 728
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2013-10-31",
+   "masked_days": 710
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "FALI",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "FALI",
+   "mainshock": "2016-02-05",
+   "masked_days": 644
+  },
+  {
+   "station": "FENP",
+   "mainshock": "2013-06-02",
+   "masked_days": 725
+  },
+  {
+   "station": "FENP",
+   "mainshock": "2013-10-31",
+   "masked_days": 720
+  },
+  {
+   "station": "FLNM",
+   "mainshock": "2013-06-02",
+   "masked_days": 688
+  },
+  {
+   "station": "FLNM",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "FLON",
+   "mainshock": "2012-06-09",
+   "masked_days": 620
+  },
+  {
+   "station": "FNGU",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "FONB",
+   "mainshock": "2013-06-02",
+   "masked_days": 664
+  },
+  {
+   "station": "FONB",
+   "mainshock": "2013-10-31",
+   "masked_days": 699
+  },
+  {
+   "station": "FONG",
+   "mainshock": "2016-02-05",
+   "masked_days": 687
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2010-03-04",
+   "masked_days": 327
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2013-06-02",
+   "masked_days": 418
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2013-10-31",
+   "masked_days": 495
+  },
+  {
+   "station": "FUNY",
+   "mainshock": "2013-06-02",
+   "masked_days": 701
+  },
+  {
+   "station": "FUQE",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "FUQE",
+   "mainshock": "2013-10-31",
+   "masked_days": 680
+  },
+  {
+   "station": "GAIS",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "GAIS",
+   "mainshock": "2016-02-05",
+   "masked_days": 473
+  },
+  {
+   "station": "GFES",
+   "mainshock": "2013-06-02",
+   "masked_days": 677
+  },
+  {
+   "station": "GOLI",
+   "mainshock": "2012-06-09",
+   "masked_days": 54
+  },
+  {
+   "station": "GOLI",
+   "mainshock": "2014-12-10",
+   "masked_days": 654
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2010-03-04",
+   "masked_days": 679
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2013-10-31",
+   "masked_days": 667
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2016-02-05",
+   "masked_days": 632
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2010-03-04",
+   "masked_days": 662
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2013-06-02",
+   "masked_days": 676
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2016-02-05",
+   "masked_days": 613
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2010-03-04",
+   "masked_days": 659
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2013-06-02",
+   "masked_days": 686
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2016-02-05",
+   "masked_days": 647
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2010-03-04",
+   "masked_days": 675
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2013-10-31",
+   "masked_days": 693
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2010-03-04",
+   "masked_days": 688
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS20",
+   "mainshock": "2012-06-09",
+   "masked_days": 523
+  },
+  {
+   "station": "GS21",
+   "mainshock": "2013-06-02",
+   "masked_days": 721
+  },
+  {
+   "station": "GS22",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "GS23",
+   "mainshock": "2013-06-02",
+   "masked_days": 713
+  },
+  {
+   "station": "GS24",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "GS25",
+   "mainshock": "2013-06-02",
+   "masked_days": 698
+  },
+  {
+   "station": "GS26",
+   "mainshock": "2013-06-02",
+   "masked_days": 548
+  },
+  {
+   "station": "GS26",
+   "mainshock": "2013-10-31",
+   "masked_days": 671
+  },
+  {
+   "station": "GS27",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "GS28",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "GS28",
+   "mainshock": "2016-02-05",
+   "masked_days": 690
+  },
+  {
+   "station": "GS29",
+   "mainshock": "2010-03-04",
+   "masked_days": 718
+  },
+  {
+   "station": "GS29",
+   "mainshock": "2016-02-05",
+   "masked_days": 633
+  },
+  {
+   "station": "GS30",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "GS30",
+   "mainshock": "2016-02-05",
+   "masked_days": 692
+  },
+  {
+   "station": "GS31",
+   "mainshock": "2010-03-04",
+   "masked_days": 715
+  },
+  {
+   "station": "GS31",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "GS32",
+   "mainshock": "2010-03-04",
+   "masked_days": 708
+  },
+  {
+   "station": "GS32",
+   "mainshock": "2016-02-05",
+   "masked_days": 660
+  },
+  {
+   "station": "GS33",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "GS33",
+   "mainshock": "2016-02-05",
+   "masked_days": 679
+  },
+  {
+   "station": "GS34",
+   "mainshock": "2010-03-04",
+   "masked_days": 714
+  },
+  {
+   "station": "GS34",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "GS35",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS35",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "GS36",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "GS38",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "GS39",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2010-03-04",
+   "masked_days": 714
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2013-06-02",
+   "masked_days": 693
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2016-02-05",
+   "masked_days": 640
+  },
+  {
+   "station": "GS42",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "GS42",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "GS43",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS43",
+   "mainshock": "2016-02-05",
+   "masked_days": 652
+  },
+  {
+   "station": "GS44",
+   "mainshock": "2010-03-04",
+   "masked_days": 645
+  },
+  {
+   "station": "GS44",
+   "mainshock": "2016-02-05",
+   "masked_days": 650
+  },
+  {
+   "station": "GS45",
+   "mainshock": "2010-03-04",
+   "masked_days": 527
+  },
+  {
+   "station": "GS45",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "GS46",
+   "mainshock": "2010-03-04",
+   "masked_days": 642
+  },
+  {
+   "station": "GS46",
+   "mainshock": "2016-02-05",
+   "masked_days": 670
+  },
+  {
+   "station": "GS51",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "GS51",
+   "mainshock": "2016-02-05",
+   "masked_days": 658
+  },
+  {
+   "station": "GS53",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS53",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS55",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "GS55",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS56",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "GS56",
+   "mainshock": "2016-02-05",
+   "masked_days": 634
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2010-03-04",
+   "masked_days": 484
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2013-06-02",
+   "masked_days": 701
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2013-10-31",
+   "masked_days": 698
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2016-02-05",
+   "masked_days": 619
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2010-03-04",
+   "masked_days": 501
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2013-10-31",
+   "masked_days": 711
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2016-02-05",
+   "masked_days": 664
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2010-03-04",
+   "masked_days": 511
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2013-06-02",
+   "masked_days": 560
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2013-10-31",
+   "masked_days": 484
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2016-02-05",
+   "masked_days": 666
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2010-03-04",
+   "masked_days": 416
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2013-06-02",
+   "masked_days": 368
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "GS70",
+   "mainshock": "2012-06-09",
+   "masked_days": 711
+  },
+  {
+   "station": "GS71",
+   "mainshock": "2012-06-09",
+   "masked_days": 715
+  },
+  {
+   "station": "GS72",
+   "mainshock": "2012-06-09",
+   "masked_days": 710
+  },
+  {
+   "station": "GS73",
+   "mainshock": "2016-02-05",
+   "masked_days": 563
+  },
+  {
+   "station": "GS74",
+   "mainshock": "2016-02-05",
+   "masked_days": 652
+  },
+  {
+   "station": "GS75",
+   "mainshock": "2016-02-05",
+   "masked_days": 672
+  },
+  {
+   "station": "GS76",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "GS77",
+   "mainshock": "2016-02-05",
+   "masked_days": 672
+  },
+  {
+   "station": "GS78",
+   "mainshock": "2016-02-05",
+   "masked_days": 585
+  },
+  {
+   "station": "GS79",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "GS80",
+   "mainshock": "2016-02-05",
+   "masked_days": 643
+  },
+  {
+   "station": "GS81",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "GS82",
+   "mainshock": "2013-06-02",
+   "masked_days": 168
+  },
+  {
+   "station": "GS83",
+   "mainshock": "2013-06-02",
+   "masked_days": 161
+  },
+  {
+   "station": "GS83",
+   "mainshock": "2013-10-31",
+   "masked_days": 310
+  },
+  {
+   "station": "GS84",
+   "mainshock": "2013-06-02",
+   "masked_days": 166
+  },
+  {
+   "station": "GS84",
+   "mainshock": "2013-10-31",
+   "masked_days": 315
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2013-10-31",
+   "masked_days": 716
+  },
+  {
+   "station": "HLES",
+   "mainshock": "2013-06-02",
+   "masked_days": 656
+  },
+  {
+   "station": "HLIU",
+   "mainshock": "2013-06-02",
+   "masked_days": 699
+  },
+  {
+   "station": "HLIU",
+   "mainshock": "2013-10-31",
+   "masked_days": 678
+  },
+  {
+   "station": "HNES",
+   "mainshock": "2013-06-02",
+   "masked_days": 661
+  },
+  {
+   "station": "HNSN",
+   "mainshock": "2013-06-02",
+   "masked_days": 708
+  },
+  {
+   "station": "HOKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 709
+  },
+  {
+   "station": "HOKN",
+   "mainshock": "2016-02-05",
+   "masked_days": 694
+  },
+  {
+   "station": "HOPN",
+   "mainshock": "2013-06-02",
+   "masked_days": 691
+  },
+  {
+   "station": "HRGN",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "HRGN",
+   "mainshock": "2013-10-31",
+   "masked_days": 687
+  },
+  {
+   "station": "HSUE",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "HUAL",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "HUAL",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "HUAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 564
+  },
+  {
+   "station": "HUAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 534
+  },
+  {
+   "station": "HUAP",
+   "mainshock": "2012-06-09",
+   "masked_days": 688
+  },
+  {
+   "station": "HUWE",
+   "mainshock": "2013-06-02",
+   "masked_days": 653
+  },
+  {
+   "station": "HUYS",
+   "mainshock": "2013-06-02",
+   "masked_days": 709
+  },
+  {
+   "station": "HUYS",
+   "mainshock": "2013-10-31",
+   "masked_days": 559
+  },
+  {
+   "station": "ICHU",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "ICHU",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "ILAN",
+   "mainshock": "2012-06-09",
+   "masked_days": 678
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2010-03-04",
+   "masked_days": 710
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "JLUT",
+   "mainshock": "2010-03-04",
+   "masked_days": 701
+  },
+  {
+   "station": "JLUT",
+   "mainshock": "2016-02-05",
+   "masked_days": 632
+  },
+  {
+   "station": "JMRS",
+   "mainshock": "2013-06-02",
+   "masked_days": 616
+  },
+  {
+   "station": "JMRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 607
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2010-03-04",
+   "masked_days": 647
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2013-06-02",
+   "masked_days": 709
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "JPEI",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "JPEI",
+   "mainshock": "2013-10-31",
+   "masked_days": 723
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2010-03-04",
+   "masked_days": 582
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 721
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2010-03-04",
+   "masked_days": 726
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2013-10-31",
+   "masked_days": 719
+  },
+  {
+   "station": "JWEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "JWEN",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "JYAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "JYAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "KASH",
+   "mainshock": "2010-03-04",
+   "masked_days": 709
+  },
+  {
+   "station": "KASH",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "KASU",
+   "mainshock": "2010-03-04",
+   "masked_days": 612
+  },
+  {
+   "station": "KASU",
+   "mainshock": "2016-02-05",
+   "masked_days": 507
+  },
+  {
+   "station": "KAWN",
+   "mainshock": "2010-03-04",
+   "masked_days": 702
+  },
+  {
+   "station": "KAWN",
+   "mainshock": "2016-02-05",
+   "masked_days": 565
+  },
+  {
+   "station": "KFN2",
+   "mainshock": "2013-06-02",
+   "masked_days": 338
+  },
+  {
+   "station": "KFN2",
+   "mainshock": "2013-10-31",
+   "masked_days": 484
+  },
+  {
+   "station": "KNKO",
+   "mainshock": "2013-06-02",
+   "masked_days": 725
+  },
+  {
+   "station": "KNKO",
+   "mainshock": "2013-10-31",
+   "masked_days": 725
+  },
+  {
+   "station": "KTES",
+   "mainshock": "2013-06-02",
+   "masked_days": 657
+  },
+  {
+   "station": "KZN1",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "KZN1",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2010-03-04",
+   "masked_days": 717
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2013-06-02",
+   "masked_days": 703
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2013-10-31",
+   "masked_days": 706
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "LIKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "LIKN",
+   "mainshock": "2016-02-05",
+   "masked_days": 626
+  },
+  {
+   "station": "LNCH",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "LNCH",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "LND2",
+   "mainshock": "2014-12-10",
+   "masked_days": 643
+  },
+  {
+   "station": "LNJS",
+   "mainshock": "2013-06-02",
+   "masked_days": 636
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2013-10-31",
+   "masked_days": 716
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2016-02-05",
+   "masked_days": 660
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2013-06-02",
+   "masked_days": 686
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2013-10-31",
+   "masked_days": 694
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2016-02-05",
+   "masked_days": 687
+  },
+  {
+   "station": "LSAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 722
+  },
+  {
+   "station": "LSAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 713
+  },
+  {
+   "station": "LSB0",
+   "mainshock": "2013-06-02",
+   "masked_days": 688
+  },
+  {
+   "station": "LTUN",
+   "mainshock": "2012-06-09",
+   "masked_days": 698
+  },
+  {
+   "station": "LUKN",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "MAJA",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "MAJA",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2013-06-02",
+   "masked_days": 623
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2013-10-31",
+   "masked_days": 639
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2016-02-05",
+   "masked_days": 654
+  },
+  {
+   "station": "MFEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "MFEN",
+   "mainshock": "2013-10-31",
+   "masked_days": 718
+  },
+  {
+   "station": "MLO1",
+   "mainshock": "2010-03-04",
+   "masked_days": 681
+  },
+  {
+   "station": "MLO1",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2013-06-02",
+   "masked_days": 695
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "NAAO",
+   "mainshock": "2012-06-09",
+   "masked_days": 724
+  },
+  {
+   "station": "NAZI",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "NCKU",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "NCKU",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "NDHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "NDHU",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "NEMN",
+   "mainshock": "2010-03-04",
+   "masked_days": 583
+  },
+  {
+   "station": "NEMN",
+   "mainshock": "2016-02-05",
+   "masked_days": 510
+  },
+  {
+   "station": "NHSI",
+   "mainshock": "2013-06-02",
+   "masked_days": 690
+  },
+  {
+   "station": "NHSI",
+   "mainshock": "2013-10-31",
+   "masked_days": 692
+  },
+  {
+   "station": "NIPU",
+   "mainshock": "2013-10-31",
+   "masked_days": 707
+  },
+  {
+   "station": "NIUT",
+   "mainshock": "2012-06-09",
+   "masked_days": 682
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2010-03-04",
+   "masked_days": 559
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2016-02-05",
+   "masked_days": 654
+  },
+  {
+   "station": "NSAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "NSHE",
+   "mainshock": "2013-06-02",
+   "masked_days": 696
+  },
+  {
+   "station": "NTUH",
+   "mainshock": "2013-06-02",
+   "masked_days": 501
+  },
+  {
+   "station": "PAKU",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "PAOL",
+   "mainshock": "2010-03-04",
+   "masked_days": 616
+  },
+  {
+   "station": "PAOL",
+   "mainshock": "2016-02-05",
+   "masked_days": 693
+  },
+  {
+   "station": "PEI1",
+   "mainshock": "2010-03-04",
+   "masked_days": 729
+  },
+  {
+   "station": "PEI1",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "PEIN",
+   "mainshock": "2010-03-04",
+   "masked_days": 668
+  },
+  {
+   "station": "PEIN",
+   "mainshock": "2016-02-05",
+   "masked_days": 249
+  },
+  {
+   "station": "PING",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "PING",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "PINT",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "PINT",
+   "mainshock": "2013-10-31",
+   "masked_days": 686
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2010-03-04",
+   "masked_days": 721
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "PLIM",
+   "mainshock": "2013-06-02",
+   "masked_days": 561
+  },
+  {
+   "station": "PLIM",
+   "mainshock": "2013-10-31",
+   "masked_days": 566
+  },
+  {
+   "station": "PLIN",
+   "mainshock": "2012-06-09",
+   "masked_days": 729
+  },
+  {
+   "station": "PNCY",
+   "mainshock": "2014-12-10",
+   "masked_days": 595
+  },
+  {
+   "station": "PNCY",
+   "mainshock": "2016-05-31",
+   "masked_days": 549
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2010-03-04",
+   "masked_days": 723
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2013-06-02",
+   "masked_days": 728
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "RFES",
+   "mainshock": "2010-03-04",
+   "masked_days": 511
+  },
+  {
+   "station": "RFES",
+   "mainshock": "2016-02-05",
+   "masked_days": 542
+  },
+  {
+   "station": "S011",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "S011",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "S012",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "S012",
+   "mainshock": "2016-02-05",
+   "masked_days": 615
+  },
+  {
+   "station": "S016",
+   "mainshock": "2013-06-02",
+   "masked_days": 676
+  },
+  {
+   "station": "S103",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "S103",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "S103",
+   "mainshock": "2016-02-05",
+   "masked_days": 692
+  },
+  {
+   "station": "S104",
+   "mainshock": "2010-03-04",
+   "masked_days": 683
+  },
+  {
+   "station": "S104",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "S105",
+   "mainshock": "2010-03-04",
+   "masked_days": 686
+  },
+  {
+   "station": "S105",
+   "mainshock": "2013-10-31",
+   "masked_days": 723
+  },
+  {
+   "station": "S105",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "S106",
+   "mainshock": "2010-03-04",
+   "masked_days": 659
+  },
+  {
+   "station": "S106",
+   "mainshock": "2016-02-05",
+   "masked_days": 694
+  },
+  {
+   "station": "S167",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "S167",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "S169",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "S169",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "S23R",
+   "mainshock": "2010-03-04",
+   "masked_days": 680
+  },
+  {
+   "station": "S23R",
+   "mainshock": "2016-02-05",
+   "masked_days": 656
+  },
+  {
+   "station": "SAME",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "SAND",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "SAND",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2010-03-04",
+   "masked_days": 716
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2013-06-02",
+   "masked_days": 687
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2013-10-31",
+   "masked_days": 696
+  },
+  {
+   "station": "SANW",
+   "mainshock": "2016-02-05",
+   "masked_days": 678
+  },
+  {
+   "station": "SCES",
+   "mainshock": "2010-03-04",
+   "masked_days": 493
+  },
+  {
+   "station": "SCES",
+   "mainshock": "2016-02-05",
+   "masked_days": 539
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2012-06-09",
+   "masked_days": 670
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2013-10-31",
+   "masked_days": 707
+  },
+  {
+   "station": "SGAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 720
+  },
+  {
+   "station": "SGAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "SGUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 724
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 710
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "SHLU",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "SHUL",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "SHUL",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "SHWA",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "SHWA",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2012-06-09",
+   "masked_days": 716
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2013-06-02",
+   "masked_days": 713
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2013-10-31",
+   "masked_days": 704
+  },
+  {
+   "station": "SINY",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "SINY",
+   "mainshock": "2013-10-31",
+   "masked_days": 658
+  },
+  {
+   "station": "SJES",
+   "mainshock": "2013-06-02",
+   "masked_days": 641
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2010-03-04",
+   "masked_days": 701
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2016-02-05",
+   "masked_days": 667
+  },
+  {
+   "station": "SLIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 672
+  },
+  {
+   "station": "SLIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 677
+  },
+  {
+   "station": "SLNP",
+   "mainshock": "2012-06-09",
+   "masked_days": 718
+  },
+  {
+   "station": "SOFN",
+   "mainshock": "2013-06-02",
+   "masked_days": 699
+  },
+  {
+   "station": "SOFN",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "SONA",
+   "mainshock": "2013-06-02",
+   "masked_days": 674
+  },
+  {
+   "station": "SPAO",
+   "mainshock": "2013-06-02",
+   "masked_days": 703
+  },
+  {
+   "station": "SPAO",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "SSES",
+   "mainshock": "2013-06-02",
+   "masked_days": 483
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2010-03-04",
+   "masked_days": 708
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 677
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "SUAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "SUAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 661
+  },
+  {
+   "station": "SUN1",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "SUN1",
+   "mainshock": "2013-10-31",
+   "masked_days": 725
+  },
+  {
+   "station": "TACH",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2013-10-31",
+   "masked_days": 714
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2010-03-04",
+   "masked_days": 621
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2013-10-31",
+   "masked_days": 669
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2016-02-05",
+   "masked_days": 583
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2010-03-04",
+   "masked_days": 630
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2013-06-02",
+   "masked_days": 651
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2016-02-05",
+   "masked_days": 580
+  },
+  {
+   "station": "TASO",
+   "mainshock": "2013-06-02",
+   "masked_days": 640
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2013-10-31",
+   "masked_days": 702
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2010-03-04",
+   "masked_days": 705
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2013-10-31",
+   "masked_days": 692
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2016-02-05",
+   "masked_days": 674
+  },
+  {
+   "station": "TEGS",
+   "mainshock": "2013-06-02",
+   "masked_days": 718
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2010-03-04",
+   "masked_days": 715
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2013-06-02",
+   "masked_days": 596
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2013-10-31",
+   "masked_days": 601
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2016-02-05",
+   "masked_days": 485
+  },
+  {
+   "station": "TKJS",
+   "mainshock": "2013-06-02",
+   "masked_days": 651
+  },
+  {
+   "station": "TL01",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL01",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TL02",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL02",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TL03",
+   "mainshock": "2013-06-02",
+   "masked_days": 217
+  },
+  {
+   "station": "TL03",
+   "mainshock": "2013-10-31",
+   "masked_days": 333
+  },
+  {
+   "station": "TL05",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL05",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TMAL",
+   "mainshock": "2010-03-04",
+   "masked_days": 526
+  },
+  {
+   "station": "TMAL",
+   "mainshock": "2016-02-05",
+   "masked_days": 5
+  },
+  {
+   "station": "TMAM",
+   "mainshock": "2010-03-04",
+   "masked_days": 720
+  },
+  {
+   "station": "TMAM",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "TSIO",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2010-03-04",
+   "masked_days": 527
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2013-06-02",
+   "masked_days": 246
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2013-10-31",
+   "masked_days": 381
+  },
+  {
+   "station": "TTSH",
+   "mainshock": "2010-03-04",
+   "masked_days": 581
+  },
+  {
+   "station": "TTSH",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "TTUN",
+   "mainshock": "2010-03-04",
+   "masked_days": 694
+  },
+  {
+   "station": "TTUN",
+   "mainshock": "2016-02-05",
+   "masked_days": 674
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2010-03-04",
+   "masked_days": 461
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2013-10-31",
+   "masked_days": 605
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "TUNM",
+   "mainshock": "2013-06-02",
+   "masked_days": 698
+  },
+  {
+   "station": "TUNM",
+   "mainshock": "2013-10-31",
+   "masked_days": 699
+  },
+  {
+   "station": "TUNS",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "TUNS",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "VR01",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "VR02",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "VR03",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "W021",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "W021",
+   "mainshock": "2013-06-02",
+   "masked_days": 454
+  },
+  {
+   "station": "W021",
+   "mainshock": "2016-02-05",
+   "masked_days": 624
+  },
+  {
+   "station": "W029",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "W029",
+   "mainshock": "2013-06-02",
+   "masked_days": 454
+  },
+  {
+   "station": "W029",
+   "mainshock": "2013-10-31",
+   "masked_days": 605
+  },
+  {
+   "station": "W029",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "WARO",
+   "mainshock": "2013-06-02",
+   "masked_days": 673
+  },
+  {
+   "station": "WARO",
+   "mainshock": "2013-10-31",
+   "masked_days": 666
+  },
+  {
+   "station": "WCRS",
+   "mainshock": "2013-06-02",
+   "masked_days": 440
+  },
+  {
+   "station": "WCRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 590
+  },
+  {
+   "station": "WDAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "WDAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "WFEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "WLIP",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "WULI",
+   "mainshock": "2013-06-02",
+   "masked_days": 601
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2013-06-02",
+   "masked_days": 678
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2013-10-31",
+   "masked_days": 546
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2016-02-05",
+   "masked_days": 593
+  },
+  {
+   "station": "WUST",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "WUST",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "XIAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 666
+  },
+  {
+   "station": "YENL",
+   "mainshock": "2013-06-02",
+   "masked_days": 714
+  },
+  {
+   "station": "YENL",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "YILN",
+   "mainshock": "2012-06-09",
+   "masked_days": 285
+  },
+  {
+   "station": "YJLO",
+   "mainshock": "2010-03-04",
+   "masked_days": 457
+  },
+  {
+   "station": "YJLO",
+   "mainshock": "2016-02-05",
+   "masked_days": 669
+  },
+  {
+   "station": "YSLL",
+   "mainshock": "2013-06-02",
+   "masked_days": 669
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2010-03-04",
+   "masked_days": 345
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2013-06-02",
+   "masked_days": 670
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2013-10-31",
+   "masked_days": 662
+  },
+  {
+   "station": "YUNL",
+   "mainshock": "2013-06-02",
+   "masked_days": 644
+  },
+  {
+   "station": "YUNL",
+   "mainshock": "2013-10-31",
+   "masked_days": 664
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2010-03-04",
+   "masked_days": 717
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2013-06-02",
+   "masked_days": 585
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2013-10-31",
+   "masked_days": 651
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "ZEND",
+   "mainshock": "2010-03-04",
+   "masked_days": 684
+  },
+  {
+   "station": "ZEND",
+   "mainshock": "2016-02-05",
+   "masked_days": 644
+  },
+  {
+   "station": "AKND",
+   "mainshock": "2010-03-04",
+   "masked_days": 705
+  },
+  {
+   "station": "AKND",
+   "mainshock": "2016-02-05",
+   "masked_days": 645
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2010-03-04",
+   "masked_days": 702
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2013-10-31",
+   "masked_days": 685
+  },
+  {
+   "station": "ALIS",
+   "mainshock": "2016-02-05",
+   "masked_days": 657
+  },
+  {
+   "station": "BANP",
+   "mainshock": "2010-03-04",
+   "masked_days": 518
+  },
+  {
+   "station": "BANP",
+   "mainshock": "2016-02-05",
+   "masked_days": 663
+  },
+  {
+   "station": "BDES",
+   "mainshock": "2010-03-04",
+   "masked_days": 696
+  },
+  {
+   "station": "BDES",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "BIMO",
+   "mainshock": "2016-02-05",
+   "masked_days": 671
+  },
+  {
+   "station": "BKBL",
+   "mainshock": "2010-03-04",
+   "masked_days": 690
+  },
+  {
+   "station": "BKBL",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "BLOW",
+   "mainshock": "2013-06-02",
+   "masked_days": 662
+  },
+  {
+   "station": "BLOW",
+   "mainshock": "2013-10-31",
+   "masked_days": 678
+  },
+  {
+   "station": "BYRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 622
+  },
+  {
+   "station": "BYRS",
+   "mainshock": "2016-02-05",
+   "masked_days": 399
+  },
+  {
+   "station": "C001",
+   "mainshock": "2010-03-04",
+   "masked_days": 633
+  },
+  {
+   "station": "C001",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "C001",
+   "mainshock": "2013-10-31",
+   "masked_days": 719
+  },
+  {
+   "station": "C001",
+   "mainshock": "2016-02-05",
+   "masked_days": 659
+  },
+  {
+   "station": "C002",
+   "mainshock": "2010-03-04",
+   "masked_days": 657
+  },
+  {
+   "station": "C002",
+   "mainshock": "2013-06-02",
+   "masked_days": 515
+  },
+  {
+   "station": "C002",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "CAOT",
+   "mainshock": "2013-06-02",
+   "masked_days": 718
+  },
+  {
+   "station": "CHEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 725
+  },
+  {
+   "station": "CHEN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "CHGO",
+   "mainshock": "2010-03-04",
+   "masked_days": 724
+  },
+  {
+   "station": "CHGO",
+   "mainshock": "2013-10-31",
+   "masked_days": 681
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2010-03-04",
+   "masked_days": 600
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2013-06-02",
+   "masked_days": 712
+  },
+  {
+   "station": "CHIA",
+   "mainshock": "2016-02-05",
+   "masked_days": 628
+  },
+  {
+   "station": "CHIE",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "CHIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "CHIU",
+   "mainshock": "2013-06-02",
+   "masked_days": 655
+  },
+  {
+   "station": "CHIU",
+   "mainshock": "2013-10-31",
+   "masked_days": 546
+  },
+  {
+   "station": "CHKU",
+   "mainshock": "2010-03-04",
+   "masked_days": 624
+  },
+  {
+   "station": "CHKU",
+   "mainshock": "2016-02-05",
+   "masked_days": 688
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2012-06-09",
+   "masked_days": 611
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2013-06-02",
+   "masked_days": 645
+  },
+  {
+   "station": "CHNT",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "CHSG",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2010-03-04",
+   "masked_days": 592
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2013-06-02",
+   "masked_days": 667
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2013-10-31",
+   "masked_days": 673
+  },
+  {
+   "station": "CHUK",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2013-10-31",
+   "masked_days": 550
+  },
+  {
+   "station": "CHUL",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "CHUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "CHUN",
+   "mainshock": "2013-10-31",
+   "masked_days": 686
+  },
+  {
+   "station": "CHYI",
+   "mainshock": "2010-03-04",
+   "masked_days": 676
+  },
+  {
+   "station": "CHYI",
+   "mainshock": "2016-02-05",
+   "masked_days": 625
+  },
+  {
+   "station": "CISH",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "CISH",
+   "mainshock": "2016-02-05",
+   "masked_days": 664
+  },
+  {
+   "station": "CKSV",
+   "mainshock": "2010-03-04",
+   "masked_days": 200
+  },
+  {
+   "station": "CKSV",
+   "mainshock": "2016-02-05",
+   "masked_days": 682
+  },
+  {
+   "station": "CLON",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "CLON",
+   "mainshock": "2016-02-05",
+   "masked_days": 690
+  },
+  {
+   "station": "CTOU",
+   "mainshock": "2010-03-04",
+   "masked_days": 689
+  },
+  {
+   "station": "CTOU",
+   "mainshock": "2016-02-05",
+   "masked_days": 647
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "CWEN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "DAHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "DAJN",
+   "mainshock": "2010-03-04",
+   "masked_days": 683
+  },
+  {
+   "station": "DAJN",
+   "mainshock": "2016-02-05",
+   "masked_days": 682
+  },
+  {
+   "station": "DALO",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "DANI",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "DASU",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "DAWU",
+   "mainshock": "2010-03-04",
+   "masked_days": 716
+  },
+  {
+   "station": "DAWU",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "DCHU",
+   "mainshock": "2013-10-31",
+   "masked_days": 665
+  },
+  {
+   "station": "DJES",
+   "mainshock": "2010-03-04",
+   "masked_days": 13
+  },
+  {
+   "station": "DJES",
+   "mainshock": "2016-02-05",
+   "masked_days": 656
+  },
+  {
+   "station": "DNAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 690
+  },
+  {
+   "station": "DNFU",
+   "mainshock": "2013-06-02",
+   "masked_days": 726
+  },
+  {
+   "station": "DNFU",
+   "mainshock": "2013-10-31",
+   "masked_days": 727
+  },
+  {
+   "station": "DONA",
+   "mainshock": "2010-03-04",
+   "masked_days": 579
+  },
+  {
+   "station": "DONA",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "DOSH",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "DPIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "DPIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "DSIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 708
+  },
+  {
+   "station": "DSIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "DULI",
+   "mainshock": "2010-03-04",
+   "masked_days": 503
+  },
+  {
+   "station": "DULI",
+   "mainshock": "2013-10-31",
+   "masked_days": 621
+  },
+  {
+   "station": "ERLN",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2010-03-04",
+   "masked_days": 728
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2013-10-31",
+   "masked_days": 710
+  },
+  {
+   "station": "ERPN",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "FALI",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "FALI",
+   "mainshock": "2016-02-05",
+   "masked_days": 644
+  },
+  {
+   "station": "FENP",
+   "mainshock": "2013-06-02",
+   "masked_days": 725
+  },
+  {
+   "station": "FENP",
+   "mainshock": "2013-10-31",
+   "masked_days": 720
+  },
+  {
+   "station": "FLNM",
+   "mainshock": "2013-06-02",
+   "masked_days": 688
+  },
+  {
+   "station": "FLNM",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "FLON",
+   "mainshock": "2012-06-09",
+   "masked_days": 620
+  },
+  {
+   "station": "FNGU",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "FONB",
+   "mainshock": "2013-06-02",
+   "masked_days": 664
+  },
+  {
+   "station": "FONB",
+   "mainshock": "2013-10-31",
+   "masked_days": 699
+  },
+  {
+   "station": "FONG",
+   "mainshock": "2016-02-05",
+   "masked_days": 687
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2010-03-04",
+   "masked_days": 327
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2013-06-02",
+   "masked_days": 418
+  },
+  {
+   "station": "FUDN",
+   "mainshock": "2013-10-31",
+   "masked_days": 495
+  },
+  {
+   "station": "FUNY",
+   "mainshock": "2013-06-02",
+   "masked_days": 701
+  },
+  {
+   "station": "FUQE",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "FUQE",
+   "mainshock": "2013-10-31",
+   "masked_days": 680
+  },
+  {
+   "station": "GAIS",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "GAIS",
+   "mainshock": "2016-02-05",
+   "masked_days": 473
+  },
+  {
+   "station": "GFES",
+   "mainshock": "2013-06-02",
+   "masked_days": 677
+  },
+  {
+   "station": "GOLI",
+   "mainshock": "2012-06-09",
+   "masked_days": 54
+  },
+  {
+   "station": "GOLI",
+   "mainshock": "2014-12-10",
+   "masked_days": 654
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2010-03-04",
+   "masked_days": 679
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2013-10-31",
+   "masked_days": 667
+  },
+  {
+   "station": "GS05",
+   "mainshock": "2016-02-05",
+   "masked_days": 632
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2010-03-04",
+   "masked_days": 662
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2013-06-02",
+   "masked_days": 676
+  },
+  {
+   "station": "GS06",
+   "mainshock": "2016-02-05",
+   "masked_days": 613
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2010-03-04",
+   "masked_days": 659
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2013-06-02",
+   "masked_days": 686
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "GS07",
+   "mainshock": "2016-02-05",
+   "masked_days": 647
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2010-03-04",
+   "masked_days": 675
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2013-10-31",
+   "masked_days": 693
+  },
+  {
+   "station": "GS17",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2010-03-04",
+   "masked_days": 688
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "GS18",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS20",
+   "mainshock": "2012-06-09",
+   "masked_days": 523
+  },
+  {
+   "station": "GS21",
+   "mainshock": "2013-06-02",
+   "masked_days": 721
+  },
+  {
+   "station": "GS22",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "GS23",
+   "mainshock": "2013-06-02",
+   "masked_days": 713
+  },
+  {
+   "station": "GS24",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "GS25",
+   "mainshock": "2013-06-02",
+   "masked_days": 698
+  },
+  {
+   "station": "GS26",
+   "mainshock": "2013-06-02",
+   "masked_days": 548
+  },
+  {
+   "station": "GS26",
+   "mainshock": "2013-10-31",
+   "masked_days": 671
+  },
+  {
+   "station": "GS27",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "GS28",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "GS28",
+   "mainshock": "2016-02-05",
+   "masked_days": 690
+  },
+  {
+   "station": "GS29",
+   "mainshock": "2010-03-04",
+   "masked_days": 718
+  },
+  {
+   "station": "GS29",
+   "mainshock": "2016-02-05",
+   "masked_days": 633
+  },
+  {
+   "station": "GS30",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "GS30",
+   "mainshock": "2016-02-05",
+   "masked_days": 692
+  },
+  {
+   "station": "GS31",
+   "mainshock": "2010-03-04",
+   "masked_days": 715
+  },
+  {
+   "station": "GS31",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "GS32",
+   "mainshock": "2010-03-04",
+   "masked_days": 708
+  },
+  {
+   "station": "GS32",
+   "mainshock": "2016-02-05",
+   "masked_days": 660
+  },
+  {
+   "station": "GS33",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "GS33",
+   "mainshock": "2016-02-05",
+   "masked_days": 679
+  },
+  {
+   "station": "GS34",
+   "mainshock": "2010-03-04",
+   "masked_days": 714
+  },
+  {
+   "station": "GS34",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "GS35",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS35",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "GS36",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "GS38",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "GS39",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2010-03-04",
+   "masked_days": 714
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2013-06-02",
+   "masked_days": 693
+  },
+  {
+   "station": "GS41",
+   "mainshock": "2016-02-05",
+   "masked_days": 640
+  },
+  {
+   "station": "GS42",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "GS42",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "GS43",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS43",
+   "mainshock": "2016-02-05",
+   "masked_days": 652
+  },
+  {
+   "station": "GS44",
+   "mainshock": "2010-03-04",
+   "masked_days": 645
+  },
+  {
+   "station": "GS44",
+   "mainshock": "2016-02-05",
+   "masked_days": 650
+  },
+  {
+   "station": "GS45",
+   "mainshock": "2010-03-04",
+   "masked_days": 527
+  },
+  {
+   "station": "GS45",
+   "mainshock": "2016-02-05",
+   "masked_days": 668
+  },
+  {
+   "station": "GS46",
+   "mainshock": "2010-03-04",
+   "masked_days": 642
+  },
+  {
+   "station": "GS46",
+   "mainshock": "2016-02-05",
+   "masked_days": 670
+  },
+  {
+   "station": "GS51",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "GS51",
+   "mainshock": "2016-02-05",
+   "masked_days": 658
+  },
+  {
+   "station": "GS53",
+   "mainshock": "2010-03-04",
+   "masked_days": 707
+  },
+  {
+   "station": "GS53",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS55",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "GS55",
+   "mainshock": "2016-02-05",
+   "masked_days": 637
+  },
+  {
+   "station": "GS56",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "GS56",
+   "mainshock": "2016-02-05",
+   "masked_days": 634
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2010-03-04",
+   "masked_days": 484
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2013-06-02",
+   "masked_days": 701
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2013-10-31",
+   "masked_days": 698
+  },
+  {
+   "station": "GS63",
+   "mainshock": "2016-02-05",
+   "masked_days": 619
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2010-03-04",
+   "masked_days": 501
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2013-10-31",
+   "masked_days": 711
+  },
+  {
+   "station": "GS64",
+   "mainshock": "2016-02-05",
+   "masked_days": 664
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2010-03-04",
+   "masked_days": 511
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2013-06-02",
+   "masked_days": 560
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2013-10-31",
+   "masked_days": 484
+  },
+  {
+   "station": "GS67",
+   "mainshock": "2016-02-05",
+   "masked_days": 666
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2010-03-04",
+   "masked_days": 416
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2013-06-02",
+   "masked_days": 368
+  },
+  {
+   "station": "GS68",
+   "mainshock": "2016-02-05",
+   "masked_days": 680
+  },
+  {
+   "station": "GS70",
+   "mainshock": "2012-06-09",
+   "masked_days": 711
+  },
+  {
+   "station": "GS71",
+   "mainshock": "2012-06-09",
+   "masked_days": 715
+  },
+  {
+   "station": "GS72",
+   "mainshock": "2012-06-09",
+   "masked_days": 710
+  },
+  {
+   "station": "GS73",
+   "mainshock": "2016-02-05",
+   "masked_days": 563
+  },
+  {
+   "station": "GS74",
+   "mainshock": "2016-02-05",
+   "masked_days": 652
+  },
+  {
+   "station": "GS75",
+   "mainshock": "2016-02-05",
+   "masked_days": 672
+  },
+  {
+   "station": "GS76",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "GS77",
+   "mainshock": "2016-02-05",
+   "masked_days": 672
+  },
+  {
+   "station": "GS78",
+   "mainshock": "2016-02-05",
+   "masked_days": 585
+  },
+  {
+   "station": "GS79",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "GS80",
+   "mainshock": "2016-02-05",
+   "masked_days": 643
+  },
+  {
+   "station": "GS81",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "GS82",
+   "mainshock": "2013-06-02",
+   "masked_days": 168
+  },
+  {
+   "station": "GS83",
+   "mainshock": "2013-06-02",
+   "masked_days": 161
+  },
+  {
+   "station": "GS83",
+   "mainshock": "2013-10-31",
+   "masked_days": 310
+  },
+  {
+   "station": "GS84",
+   "mainshock": "2013-06-02",
+   "masked_days": 166
+  },
+  {
+   "station": "GS84",
+   "mainshock": "2013-10-31",
+   "masked_days": 315
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "GUKN",
+   "mainshock": "2013-10-31",
+   "masked_days": 716
+  },
+  {
+   "station": "HLES",
+   "mainshock": "2013-06-02",
+   "masked_days": 656
+  },
+  {
+   "station": "HLIU",
+   "mainshock": "2013-06-02",
+   "masked_days": 699
+  },
+  {
+   "station": "HLIU",
+   "mainshock": "2013-10-31",
+   "masked_days": 678
+  },
+  {
+   "station": "HNES",
+   "mainshock": "2013-06-02",
+   "masked_days": 661
+  },
+  {
+   "station": "HNSN",
+   "mainshock": "2013-06-02",
+   "masked_days": 708
+  },
+  {
+   "station": "HOKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 709
+  },
+  {
+   "station": "HOKN",
+   "mainshock": "2016-02-05",
+   "masked_days": 694
+  },
+  {
+   "station": "HOPN",
+   "mainshock": "2013-06-02",
+   "masked_days": 691
+  },
+  {
+   "station": "HRGN",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "HRGN",
+   "mainshock": "2013-10-31",
+   "masked_days": 687
+  },
+  {
+   "station": "HSUE",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "HUAL",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "HUAL",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "HUAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 564
+  },
+  {
+   "station": "HUAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 534
+  },
+  {
+   "station": "HUAP",
+   "mainshock": "2012-06-09",
+   "masked_days": 688
+  },
+  {
+   "station": "HUWE",
+   "mainshock": "2013-06-02",
+   "masked_days": 653
+  },
+  {
+   "station": "HUYS",
+   "mainshock": "2013-06-02",
+   "masked_days": 709
+  },
+  {
+   "station": "HUYS",
+   "mainshock": "2013-10-31",
+   "masked_days": 559
+  },
+  {
+   "station": "ICHU",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "ICHU",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "ILAN",
+   "mainshock": "2012-06-09",
+   "masked_days": 678
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2010-03-04",
+   "masked_days": 710
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "JHCI",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "JLUT",
+   "mainshock": "2010-03-04",
+   "masked_days": 701
+  },
+  {
+   "station": "JLUT",
+   "mainshock": "2016-02-05",
+   "masked_days": 632
+  },
+  {
+   "station": "JMRS",
+   "mainshock": "2013-06-02",
+   "masked_days": 616
+  },
+  {
+   "station": "JMRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 607
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2010-03-04",
+   "masked_days": 647
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2013-06-02",
+   "masked_days": 709
+  },
+  {
+   "station": "JONP",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "JPEI",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "JPEI",
+   "mainshock": "2013-10-31",
+   "masked_days": 723
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2010-03-04",
+   "masked_days": 582
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 730
+  },
+  {
+   "station": "JPIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 721
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2010-03-04",
+   "masked_days": 726
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "JULI",
+   "mainshock": "2013-10-31",
+   "masked_days": 719
+  },
+  {
+   "station": "JWEN",
+   "mainshock": "2010-03-04",
+   "masked_days": 727
+  },
+  {
+   "station": "JWEN",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "JYAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 723
+  },
+  {
+   "station": "JYAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "KASH",
+   "mainshock": "2010-03-04",
+   "masked_days": 709
+  },
+  {
+   "station": "KASH",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "KASU",
+   "mainshock": "2010-03-04",
+   "masked_days": 612
+  },
+  {
+   "station": "KASU",
+   "mainshock": "2016-02-05",
+   "masked_days": 507
+  },
+  {
+   "station": "KAWN",
+   "mainshock": "2010-03-04",
+   "masked_days": 702
+  },
+  {
+   "station": "KAWN",
+   "mainshock": "2016-02-05",
+   "masked_days": 565
+  },
+  {
+   "station": "KFN2",
+   "mainshock": "2013-06-02",
+   "masked_days": 338
+  },
+  {
+   "station": "KFN2",
+   "mainshock": "2013-10-31",
+   "masked_days": 484
+  },
+  {
+   "station": "KNKO",
+   "mainshock": "2013-06-02",
+   "masked_days": 725
+  },
+  {
+   "station": "KNKO",
+   "mainshock": "2013-10-31",
+   "masked_days": 725
+  },
+  {
+   "station": "KTES",
+   "mainshock": "2013-06-02",
+   "masked_days": 657
+  },
+  {
+   "station": "KZN1",
+   "mainshock": "2013-06-02",
+   "masked_days": 692
+  },
+  {
+   "station": "KZN1",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2010-03-04",
+   "masked_days": 717
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2013-06-02",
+   "masked_days": 703
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2013-10-31",
+   "masked_days": 706
+  },
+  {
+   "station": "LAIG",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "LIKN",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "LIKN",
+   "mainshock": "2016-02-05",
+   "masked_days": 626
+  },
+  {
+   "station": "LNCH",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "LNCH",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "LND2",
+   "mainshock": "2014-12-10",
+   "masked_days": 643
+  },
+  {
+   "station": "LNJS",
+   "mainshock": "2013-06-02",
+   "masked_days": 636
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2013-10-31",
+   "masked_days": 716
+  },
+  {
+   "station": "LONT",
+   "mainshock": "2016-02-05",
+   "masked_days": 660
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2013-06-02",
+   "masked_days": 686
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2013-10-31",
+   "masked_days": 694
+  },
+  {
+   "station": "LOYE",
+   "mainshock": "2016-02-05",
+   "masked_days": 687
+  },
+  {
+   "station": "LSAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 722
+  },
+  {
+   "station": "LSAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 713
+  },
+  {
+   "station": "LSB0",
+   "mainshock": "2013-06-02",
+   "masked_days": 688
+  },
+  {
+   "station": "LTUN",
+   "mainshock": "2012-06-09",
+   "masked_days": 698
+  },
+  {
+   "station": "LUKN",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "MAJA",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "MAJA",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2013-06-02",
+   "masked_days": 623
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2013-10-31",
+   "masked_days": 639
+  },
+  {
+   "station": "MAYA",
+   "mainshock": "2016-02-05",
+   "masked_days": 654
+  },
+  {
+   "station": "MFEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 707
+  },
+  {
+   "station": "MFEN",
+   "mainshock": "2013-10-31",
+   "masked_days": 718
+  },
+  {
+   "station": "MLO1",
+   "mainshock": "2010-03-04",
+   "masked_days": 681
+  },
+  {
+   "station": "MLO1",
+   "mainshock": "2016-02-05",
+   "masked_days": 676
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2013-06-02",
+   "masked_days": 695
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "MOTN",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "NAAO",
+   "mainshock": "2012-06-09",
+   "masked_days": 724
+  },
+  {
+   "station": "NAZI",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "NCKU",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "NCKU",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "NDHU",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "NDHU",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "NEMN",
+   "mainshock": "2010-03-04",
+   "masked_days": 583
+  },
+  {
+   "station": "NEMN",
+   "mainshock": "2016-02-05",
+   "masked_days": 510
+  },
+  {
+   "station": "NHSI",
+   "mainshock": "2013-06-02",
+   "masked_days": 690
+  },
+  {
+   "station": "NHSI",
+   "mainshock": "2013-10-31",
+   "masked_days": 692
+  },
+  {
+   "station": "NIPU",
+   "mainshock": "2013-10-31",
+   "masked_days": 707
+  },
+  {
+   "station": "NIUT",
+   "mainshock": "2012-06-09",
+   "masked_days": 682
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2010-03-04",
+   "masked_days": 559
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "NJES",
+   "mainshock": "2016-02-05",
+   "masked_days": 654
+  },
+  {
+   "station": "NSAN",
+   "mainshock": "2013-06-02",
+   "masked_days": 719
+  },
+  {
+   "station": "NSHE",
+   "mainshock": "2013-06-02",
+   "masked_days": 696
+  },
+  {
+   "station": "NTUH",
+   "mainshock": "2013-06-02",
+   "masked_days": 501
+  },
+  {
+   "station": "PAKU",
+   "mainshock": "2013-06-02",
+   "masked_days": 717
+  },
+  {
+   "station": "PAOL",
+   "mainshock": "2010-03-04",
+   "masked_days": 616
+  },
+  {
+   "station": "PAOL",
+   "mainshock": "2016-02-05",
+   "masked_days": 693
+  },
+  {
+   "station": "PEI1",
+   "mainshock": "2010-03-04",
+   "masked_days": 729
+  },
+  {
+   "station": "PEI1",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "PEIN",
+   "mainshock": "2010-03-04",
+   "masked_days": 668
+  },
+  {
+   "station": "PEIN",
+   "mainshock": "2016-02-05",
+   "masked_days": 249
+  },
+  {
+   "station": "PING",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "PING",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "PINT",
+   "mainshock": "2013-06-02",
+   "masked_days": 684
+  },
+  {
+   "station": "PINT",
+   "mainshock": "2013-10-31",
+   "masked_days": 686
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2010-03-04",
+   "masked_days": 721
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2013-06-02",
+   "masked_days": 711
+  },
+  {
+   "station": "PKGM",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "PLIM",
+   "mainshock": "2013-06-02",
+   "masked_days": 561
+  },
+  {
+   "station": "PLIM",
+   "mainshock": "2013-10-31",
+   "masked_days": 566
+  },
+  {
+   "station": "PLIN",
+   "mainshock": "2012-06-09",
+   "masked_days": 729
+  },
+  {
+   "station": "PNCY",
+   "mainshock": "2014-12-10",
+   "masked_days": 595
+  },
+  {
+   "station": "PNCY",
+   "mainshock": "2016-05-31",
+   "masked_days": 549
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2010-03-04",
+   "masked_days": 723
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2013-06-02",
+   "masked_days": 728
+  },
+  {
+   "station": "RENI",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "RFES",
+   "mainshock": "2010-03-04",
+   "masked_days": 511
+  },
+  {
+   "station": "RFES",
+   "mainshock": "2016-02-05",
+   "masked_days": 542
+  },
+  {
+   "station": "S011",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "S011",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "S012",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "S012",
+   "mainshock": "2016-02-05",
+   "masked_days": 615
+  },
+  {
+   "station": "S016",
+   "mainshock": "2013-06-02",
+   "masked_days": 676
+  },
+  {
+   "station": "S103",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "S103",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "S103",
+   "mainshock": "2016-02-05",
+   "masked_days": 692
+  },
+  {
+   "station": "S104",
+   "mainshock": "2010-03-04",
+   "masked_days": 683
+  },
+  {
+   "station": "S104",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "S105",
+   "mainshock": "2010-03-04",
+   "masked_days": 686
+  },
+  {
+   "station": "S105",
+   "mainshock": "2013-10-31",
+   "masked_days": 723
+  },
+  {
+   "station": "S105",
+   "mainshock": "2016-02-05",
+   "masked_days": 691
+  },
+  {
+   "station": "S106",
+   "mainshock": "2010-03-04",
+   "masked_days": 659
+  },
+  {
+   "station": "S106",
+   "mainshock": "2016-02-05",
+   "masked_days": 694
+  },
+  {
+   "station": "S167",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "S167",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "S169",
+   "mainshock": "2010-03-04",
+   "masked_days": 692
+  },
+  {
+   "station": "S169",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "S23R",
+   "mainshock": "2010-03-04",
+   "masked_days": 680
+  },
+  {
+   "station": "S23R",
+   "mainshock": "2016-02-05",
+   "masked_days": 656
+  },
+  {
+   "station": "SAME",
+   "mainshock": "2016-02-05",
+   "masked_days": 677
+  },
+  {
+   "station": "SAND",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "SAND",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2010-03-04",
+   "masked_days": 716
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2013-06-02",
+   "masked_days": 687
+  },
+  {
+   "station": "SANL",
+   "mainshock": "2013-10-31",
+   "masked_days": 696
+  },
+  {
+   "station": "SANW",
+   "mainshock": "2016-02-05",
+   "masked_days": 678
+  },
+  {
+   "station": "SCES",
+   "mainshock": "2010-03-04",
+   "masked_days": 493
+  },
+  {
+   "station": "SCES",
+   "mainshock": "2016-02-05",
+   "masked_days": 539
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2012-06-09",
+   "masked_days": 670
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "SCHN",
+   "mainshock": "2013-10-31",
+   "masked_days": 707
+  },
+  {
+   "station": "SGAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 720
+  },
+  {
+   "station": "SGAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "SGUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 724
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 710
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2013-10-31",
+   "masked_days": 724
+  },
+  {
+   "station": "SHAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 681
+  },
+  {
+   "station": "SHLU",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "SHUL",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "SHUL",
+   "mainshock": "2013-10-31",
+   "masked_days": 729
+  },
+  {
+   "station": "SHWA",
+   "mainshock": "2010-03-04",
+   "masked_days": 703
+  },
+  {
+   "station": "SHWA",
+   "mainshock": "2016-02-05",
+   "masked_days": 638
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2012-06-09",
+   "masked_days": 716
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2013-06-02",
+   "masked_days": 713
+  },
+  {
+   "station": "SICH",
+   "mainshock": "2013-10-31",
+   "masked_days": 704
+  },
+  {
+   "station": "SINY",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "SINY",
+   "mainshock": "2013-10-31",
+   "masked_days": 658
+  },
+  {
+   "station": "SJES",
+   "mainshock": "2013-06-02",
+   "masked_days": 641
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2010-03-04",
+   "masked_days": 701
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2013-06-02",
+   "masked_days": 716
+  },
+  {
+   "station": "SJPU",
+   "mainshock": "2016-02-05",
+   "masked_days": 667
+  },
+  {
+   "station": "SLIN",
+   "mainshock": "2013-06-02",
+   "masked_days": 672
+  },
+  {
+   "station": "SLIN",
+   "mainshock": "2013-10-31",
+   "masked_days": 677
+  },
+  {
+   "station": "SLNP",
+   "mainshock": "2012-06-09",
+   "masked_days": 718
+  },
+  {
+   "station": "SOFN",
+   "mainshock": "2013-06-02",
+   "masked_days": 699
+  },
+  {
+   "station": "SOFN",
+   "mainshock": "2013-10-31",
+   "masked_days": 712
+  },
+  {
+   "station": "SONA",
+   "mainshock": "2013-06-02",
+   "masked_days": 674
+  },
+  {
+   "station": "SPAO",
+   "mainshock": "2013-06-02",
+   "masked_days": 703
+  },
+  {
+   "station": "SPAO",
+   "mainshock": "2013-10-31",
+   "masked_days": 690
+  },
+  {
+   "station": "SSES",
+   "mainshock": "2013-06-02",
+   "masked_days": 483
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2010-03-04",
+   "masked_days": 708
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2013-06-02",
+   "masked_days": 677
+  },
+  {
+   "station": "SSUN",
+   "mainshock": "2016-02-05",
+   "masked_days": 695
+  },
+  {
+   "station": "SUAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 730
+  },
+  {
+   "station": "SUAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 661
+  },
+  {
+   "station": "SUN1",
+   "mainshock": "2013-06-02",
+   "masked_days": 727
+  },
+  {
+   "station": "SUN1",
+   "mainshock": "2013-10-31",
+   "masked_days": 725
+  },
+  {
+   "station": "TACH",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2010-03-04",
+   "masked_days": 722
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2013-10-31",
+   "masked_days": 714
+  },
+  {
+   "station": "TAPE",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2010-03-04",
+   "masked_days": 621
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2013-10-31",
+   "masked_days": 669
+  },
+  {
+   "station": "TAPO",
+   "mainshock": "2016-02-05",
+   "masked_days": 583
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2010-03-04",
+   "masked_days": 630
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2013-06-02",
+   "masked_days": 651
+  },
+  {
+   "station": "TAPU",
+   "mainshock": "2016-02-05",
+   "masked_days": 580
+  },
+  {
+   "station": "TASO",
+   "mainshock": "2013-06-02",
+   "masked_days": 640
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2013-06-02",
+   "masked_days": 702
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2013-10-31",
+   "masked_days": 702
+  },
+  {
+   "station": "TATA",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2010-03-04",
+   "masked_days": 705
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2013-10-31",
+   "masked_days": 692
+  },
+  {
+   "station": "TAYN",
+   "mainshock": "2016-02-05",
+   "masked_days": 674
+  },
+  {
+   "station": "TEGS",
+   "mainshock": "2013-06-02",
+   "masked_days": 718
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2010-03-04",
+   "masked_days": 715
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2013-06-02",
+   "masked_days": 596
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2013-10-31",
+   "masked_days": 601
+  },
+  {
+   "station": "TENC",
+   "mainshock": "2016-02-05",
+   "masked_days": 485
+  },
+  {
+   "station": "TKJS",
+   "mainshock": "2013-06-02",
+   "masked_days": 651
+  },
+  {
+   "station": "TL01",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL01",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TL02",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL02",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TL03",
+   "mainshock": "2013-06-02",
+   "masked_days": 217
+  },
+  {
+   "station": "TL03",
+   "mainshock": "2013-10-31",
+   "masked_days": 333
+  },
+  {
+   "station": "TL05",
+   "mainshock": "2013-06-02",
+   "masked_days": 218
+  },
+  {
+   "station": "TL05",
+   "mainshock": "2013-10-31",
+   "masked_days": 367
+  },
+  {
+   "station": "TMAL",
+   "mainshock": "2010-03-04",
+   "masked_days": 526
+  },
+  {
+   "station": "TMAL",
+   "mainshock": "2016-02-05",
+   "masked_days": 5
+  },
+  {
+   "station": "TMAM",
+   "mainshock": "2010-03-04",
+   "masked_days": 720
+  },
+  {
+   "station": "TMAM",
+   "mainshock": "2016-02-05",
+   "masked_days": 683
+  },
+  {
+   "station": "TSIO",
+   "mainshock": "2013-06-02",
+   "masked_days": 729
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2010-03-04",
+   "masked_days": 527
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2013-06-02",
+   "masked_days": 246
+  },
+  {
+   "station": "TSLN",
+   "mainshock": "2013-10-31",
+   "masked_days": 381
+  },
+  {
+   "station": "TTSH",
+   "mainshock": "2010-03-04",
+   "masked_days": 581
+  },
+  {
+   "station": "TTSH",
+   "mainshock": "2016-02-05",
+   "masked_days": 684
+  },
+  {
+   "station": "TTUN",
+   "mainshock": "2010-03-04",
+   "masked_days": 694
+  },
+  {
+   "station": "TTUN",
+   "mainshock": "2016-02-05",
+   "masked_days": 674
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2010-03-04",
+   "masked_days": 461
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2013-10-31",
+   "masked_days": 605
+  },
+  {
+   "station": "TUNH",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "TUNM",
+   "mainshock": "2013-06-02",
+   "masked_days": 698
+  },
+  {
+   "station": "TUNM",
+   "mainshock": "2013-10-31",
+   "masked_days": 699
+  },
+  {
+   "station": "TUNS",
+   "mainshock": "2010-03-04",
+   "masked_days": 711
+  },
+  {
+   "station": "TUNS",
+   "mainshock": "2016-02-05",
+   "masked_days": 685
+  },
+  {
+   "station": "VR01",
+   "mainshock": "2013-06-02",
+   "masked_days": 715
+  },
+  {
+   "station": "VR02",
+   "mainshock": "2013-06-02",
+   "masked_days": 705
+  },
+  {
+   "station": "VR03",
+   "mainshock": "2013-06-02",
+   "masked_days": 720
+  },
+  {
+   "station": "W021",
+   "mainshock": "2010-03-04",
+   "masked_days": 667
+  },
+  {
+   "station": "W021",
+   "mainshock": "2013-06-02",
+   "masked_days": 454
+  },
+  {
+   "station": "W021",
+   "mainshock": "2016-02-05",
+   "masked_days": 624
+  },
+  {
+   "station": "W029",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "W029",
+   "mainshock": "2013-06-02",
+   "masked_days": 454
+  },
+  {
+   "station": "W029",
+   "mainshock": "2013-10-31",
+   "masked_days": 605
+  },
+  {
+   "station": "W029",
+   "mainshock": "2016-02-05",
+   "masked_days": 696
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2010-03-04",
+   "masked_days": 713
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2013-06-02",
+   "masked_days": 689
+  },
+  {
+   "station": "WANS",
+   "mainshock": "2013-10-31",
+   "masked_days": 701
+  },
+  {
+   "station": "WARO",
+   "mainshock": "2013-06-02",
+   "masked_days": 673
+  },
+  {
+   "station": "WARO",
+   "mainshock": "2013-10-31",
+   "masked_days": 666
+  },
+  {
+   "station": "WCRS",
+   "mainshock": "2013-06-02",
+   "masked_days": 440
+  },
+  {
+   "station": "WCRS",
+   "mainshock": "2013-10-31",
+   "masked_days": 590
+  },
+  {
+   "station": "WDAN",
+   "mainshock": "2010-03-04",
+   "masked_days": 693
+  },
+  {
+   "station": "WDAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "WFEN",
+   "mainshock": "2013-06-02",
+   "masked_days": 668
+  },
+  {
+   "station": "WLIP",
+   "mainshock": "2016-02-05",
+   "masked_days": 686
+  },
+  {
+   "station": "WULI",
+   "mainshock": "2013-06-02",
+   "masked_days": 601
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2010-03-04",
+   "masked_days": 698
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2013-06-02",
+   "masked_days": 678
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2013-10-31",
+   "masked_days": 546
+  },
+  {
+   "station": "WULU",
+   "mainshock": "2016-02-05",
+   "masked_days": 593
+  },
+  {
+   "station": "WUST",
+   "mainshock": "2010-03-04",
+   "masked_days": 719
+  },
+  {
+   "station": "WUST",
+   "mainshock": "2016-02-05",
+   "masked_days": 673
+  },
+  {
+   "station": "XIAN",
+   "mainshock": "2016-02-05",
+   "masked_days": 666
+  },
+  {
+   "station": "YENL",
+   "mainshock": "2013-06-02",
+   "masked_days": 714
+  },
+  {
+   "station": "YENL",
+   "mainshock": "2013-10-31",
+   "masked_days": 695
+  },
+  {
+   "station": "YILN",
+   "mainshock": "2012-06-09",
+   "masked_days": 285
+  },
+  {
+   "station": "YJLO",
+   "mainshock": "2010-03-04",
+   "masked_days": 457
+  },
+  {
+   "station": "YJLO",
+   "mainshock": "2016-02-05",
+   "masked_days": 669
+  },
+  {
+   "station": "YSLL",
+   "mainshock": "2013-06-02",
+   "masked_days": 669
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2010-03-04",
+   "masked_days": 345
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2013-06-02",
+   "masked_days": 670
+  },
+  {
+   "station": "YUL1",
+   "mainshock": "2013-10-31",
+   "masked_days": 662
+  },
+  {
+   "station": "YUNL",
+   "mainshock": "2013-06-02",
+   "masked_days": 644
+  },
+  {
+   "station": "YUNL",
+   "mainshock": "2013-10-31",
+   "masked_days": 664
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2010-03-04",
+   "masked_days": 717
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2013-06-02",
+   "masked_days": 585
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2013-10-31",
+   "masked_days": 651
+  },
+  {
+   "station": "YUSN",
+   "mainshock": "2016-02-05",
+   "masked_days": 689
+  },
+  {
+   "station": "ZEND",
+   "mainshock": "2010-03-04",
+   "masked_days": 684
+  },
+  {
+   "station": "ZEND",
+   "mainshock": "2016-02-05",
+   "masked_days": 644
+  }
+ ],
+ "n_stations_meta": 328,
+ "n_stations_fit": 327,
+ "n_triangles": 645,
+ "n_cells": 90,
+ "observed": {
+  "n_cells": 90,
+  "spearman_grad": 0.6277449200027164,
+  "spearman_grad_p_two-sided": 3.5508744924777e-11,
+  "spearman_rot": 0.6850573602762581,
+  "spearman_rot_p_two-sided": 9.564665758389701e-14,
+  "spearman_mag": 0.7320795749907753,
+  "spearman_mag_p_two-sided": 2.4494202343113954e-16,
+  "moran_grad_resid": 0.10861286775861667,
+  "moran_rot_resid": 0.07894538814261644
+ },
+ "p_spearman_grad_aznull_two-sided": 0.000999000999000999,
+ "p_spearman_rot_aznull_two-sided": 0.000999000999000999,
+ "p_spearman_mag_aznull_two-sided": 0.000999000999000999,
+ "p_moran_grad_aznull_two-sided": 0.5314685314685315,
+ "p_moran_rot_aznull_two-sided": 0.1958041958041958,
+ "mirror_ns": {
+  "n_cells": 90,
+  "spearman_grad": 0.35863158935724904,
+  "spearman_grad_p_two-sided": 0.0005186482982880577,
+  "spearman_rot": 0.25943334102489024,
+  "spearman_rot_p_two-sided": 0.013540360189008923,
+  "spearman_mag": 0.36899509401664987,
+  "spearman_mag_p_two-sided": 0.00034513833989987185,
+  "moran_grad_resid": 0.06186569843747826,
+  "moran_rot_resid": 0.08491807767508344
+ },
+ "rotation180": {
+  "n_cells": 90,
+  "spearman_grad": 0.49973659084370614,
+  "spearman_grad_p_two-sided": 5.316877633559083e-07,
+  "spearman_rot": 0.6782786210759577,
+  "spearman_rot_p_two-sided": 2.0639466673382252e-13,
+  "spearman_mag": 0.713715386412511,
+  "spearman_mag_p_two-sided": 2.902837067768204e-15,
+  "moran_grad_resid": 0.02134441366247083,
+  "moran_rot_resid": 0.019160093846703717
+ }
+}

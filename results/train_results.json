@@ -1,0 +1,219 @@
+{
+ "gk": {
+  "n_input": 188329,
+  "n_kept": 18358,
+  "n_clusters_raw": 9,
+  "n_aftershock_dropped": 0,
+  "n_survivor_clusters": 2,
+  "n_no_mainshock": 0,
+  "n_tested": 2,
+  "rbar": null,
+  "omega_deg": null,
+  "mean_cos_phi": null,
+  "rayleigh_p": null,
+  "phi_list": [
+   144.2067,
+   151.861
+  ],
+  "detail": [
+   {
+    "theta_mig": 255.282,
+    "disp_km": 12.678,
+    "theta_ms": 39.489,
+    "phi": 144.207,
+    "main_mag": 5.24,
+    "n_events": 11,
+    "c_end": 11968.86,
+    "c_lat": 24.3663,
+    "c_lon": 121.7391
+   },
+   {
+    "theta_mig": 142.058,
+    "disp_km": 29.412,
+    "theta_ms": 293.919,
+    "phi": 151.861,
+    "main_mag": 5.38,
+    "n_events": 19,
+    "c_end": 12233.964,
+    "c_lat": 24.4775,
+    "c_lon": 121.8445
+   }
+  ]
+ },
+ "etas": {
+  "n_input": 188329,
+  "n_kept": 150431,
+  "n_clusters_raw": 87,
+  "n_aftershock_dropped": 2,
+  "n_survivor_clusters": 57,
+  "n_no_mainshock": 46,
+  "n_tested": 11,
+  "rbar": 0.2322253197672312,
+  "omega_deg": 58.15304842805083,
+  "mean_cos_phi": 0.05590227471205682,
+  "rayleigh_p": 0.5633050089926147,
+  "rbar_azimuth_perm_p95": 0.5093309626240599,
+  "azimuth_perm_exceed_n1000": 583,
+  "timeshift_1y": {
+   "n_matched": 4,
+   "rbar": 0.5940230572510711,
+   "rayleigh_p": 0.2591500145570542
+  },
+  "timeshift_2y": {
+   "n_matched": 2,
+   "rbar": null,
+   "rayleigh_p": null
+  },
+  "timeshift_3y": {
+   "n_matched": 1,
+   "rbar": null,
+   "rayleigh_p": null
+  },
+  "phi_list": [
+   4.0499,
+   74.8517,
+   172.9728,
+   27.0746,
+   56.1506,
+   38.7895,
+   53.1363,
+   111.4197,
+   99.6015,
+   166.2091,
+   167.1708
+  ],
+  "detail": [
+   {
+    "theta_mig": 337.89,
+    "disp_km": 7.629,
+    "theta_ms": 333.84,
+    "phi": 4.05,
+    "main_mag": 5.33,
+    "n_events": 12,
+    "c_end": 9168.675,
+    "c_lat": 21.7742,
+    "c_lon": 121.0583
+   },
+   {
+    "theta_mig": 159.584,
+    "disp_km": 23.31,
+    "theta_ms": 84.732,
+    "phi": 74.852,
+    "main_mag": 5.39,
+    "n_events": 15,
+    "c_end": 10505.364,
+    "c_lat": 22.0958,
+    "c_lon": 121.361
+   },
+   {
+    "theta_mig": 207.601,
+    "disp_km": 35.003,
+    "theta_ms": 20.574,
+    "phi": 172.973,
+    "main_mag": 5.51,
+    "n_events": 30,
+    "c_end": 10707.625,
+    "c_lat": 22.1065,
+    "c_lon": 121.3724
+   },
+   {
+    "theta_mig": 330.981,
+    "disp_km": 11.694,
+    "theta_ms": 358.056,
+    "phi": 27.075,
+    "main_mag": 6.18,
+    "n_events": 38,
+    "c_end": 10691.353,
+    "c_lat": 23.987,
+    "c_lon": 122.5023
+   },
+   {
+    "theta_mig": 131.322,
+    "disp_km": 6.096,
+    "theta_ms": 187.472,
+    "phi": 56.151,
+    "main_mag": 7.3,
+    "n_events": 12,
+    "c_end": 10766.758,
+    "c_lat": 24.2757,
+    "c_lon": 120.8763
+   },
+   {
+    "theta_mig": 144.051,
+    "disp_km": 15.997,
+    "theta_ms": 182.841,
+    "phi": 38.79,
+    "main_mag": 6.07,
+    "n_events": 15,
+    "c_end": 10828.451,
+    "c_lat": 24.3298,
+    "c_lon": 120.849
+   },
+   {
+    "theta_mig": 191.853,
+    "disp_km": 6.332,
+    "theta_ms": 138.717,
+    "phi": 53.136,
+    "main_mag": 5.35,
+    "n_events": 14,
+    "c_end": 11250.687,
+    "c_lat": 23.3146,
+    "c_lon": 120.0366
+   },
+   {
+    "theta_mig": 277.45,
+    "disp_km": 23.242,
+    "theta_ms": 28.869,
+    "phi": 111.42,
+    "main_mag": 6.03,
+    "n_events": 65,
+    "c_end": 11865.777,
+    "c_lat": 22.1136,
+    "c_lon": 121.2844
+   },
+   {
+    "theta_mig": 354.24,
+    "disp_km": 31.047,
+    "theta_ms": 93.842,
+    "phi": 99.602,
+    "main_mag": 5.68,
+    "n_events": 16,
+    "c_end": 13731.697,
+    "c_lat": 22.6766,
+    "c_lon": 120.6473
+   },
+   {
+    "theta_mig": 294.296,
+    "disp_km": 10.891,
+    "theta_ms": 100.505,
+    "phi": 166.209,
+    "main_mag": 5.09,
+    "n_events": 10,
+    "c_end": 13874.509,
+    "c_lat": 24.0118,
+    "c_lon": 122.4715
+   },
+   {
+    "theta_mig": 185.193,
+    "disp_km": 4.18,
+    "theta_ms": 352.363,
+    "phi": 167.171,
+    "main_mag": 5.75,
+    "n_events": 92,
+    "c_end": 14401.272,
+    "c_lat": 21.8968,
+    "c_lon": 120.5052
+   }
+  ]
+ },
+ "conflict": {
+  "n_gk_clusters": 2,
+  "n_etas_clusters": 57,
+  "n_matched_pairs": 0,
+  "n_conflict_jaccard_lt_0p5": 0
+ },
+ "elapsed_sec": 240.2,
+ "mode": "train",
+ "mu_bg": 24.41434494495794,
+ "offspring_n": 0.28973135294854163
+}

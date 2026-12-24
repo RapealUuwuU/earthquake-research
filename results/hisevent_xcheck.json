@@ -1,0 +1,12 @@
+{
+  "pdf_file": "pipeline/data/historical/tem_hisevent.pdf",
+  "pdf_records": 126,
+  "csv_records": 126,
+  "paired": 126,
+  "counts": {
+    "收錄": 126
+  },
+  "pdf_only": 0,
+  "csv_only": 0,
+  "note": "對拍雙方皆源自 IES-R661(CWA 頁標示底本為鄭葉1989)；PDF 為 TEM 站公開 sample 節錄,非完整目錄。"
+}
