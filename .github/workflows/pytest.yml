@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install dependencies
-        run: pip install numpy pandas scipy torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple || pip install numpy pandas scipy torch
+        run: pip install numpy pandas scipy torch pytest --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple || pip install numpy pandas scipy torch pytest
       - name: Materialize test fixtures (src/app/data)
         shell: python
         run: |
