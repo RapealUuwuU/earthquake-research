@@ -1,0 +1,40 @@
+name: pytest
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ['3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: pip install numpy pandas scipy torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple || pip install numpy pandas scipy torch
+      - name: Materialize test fixtures (src/app/data)
+        shell: python
+        run: |
+          import os, shutil
+          src = 'tests/fixtures/app_data'
+          dst = 'src/app/data'
+          os.makedirs(dst, exist_ok=True)
+          for f in os.listdir(src):
+              if f.endswith('.md'):
+                  continue
+              shutil.copy(os.path.join(src, f), os.path.join(dst, f))
+          print('fixtures ready:', os.listdir(dst))
+      - name: Run tests
+        shell: bash
+        env:
+          PYTHONPATH: src/app:src/pipeline/src:src/pipeline/tests
+          PYTHONUTF8: '1'
+        run: python -X utf8 -m pytest src/pipeline/tests -q
