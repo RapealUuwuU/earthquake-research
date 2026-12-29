@@ -39,3 +39,10 @@ Xie 的地震預測與地球科學研究精選 repo（私人）。只放程式�
 - 原始大資料不在本 repo：Events 依 `events.parquet`（破專題 `pipeline/data/`）取得；GNSS 連續觀測 zip（151 MB，Zenodo DOI 10.5281/zenodo.23487069，CC BY 4.0，MD5 15abb1139859f202ed20c52d42240b95）以連結代替。
 - 危害模型線報告已於第二批入庫（2026-12-22～23 系列）；舊 hazard 產物（clean_baseline／v2_ablation／prospective_cards／human_vs_ai_arena 等，部分數字受後續審計質疑）**仍未入庫**，依 _21 不收。
 - 危害線本體程式與凍結 params 已於第三批入庫（_22）；入庫僅為保存研究紀錄，不代表對任何數字背書；部分數字受後續審計質疑。
+
+## 內容索引（2026-12-30 第四批上傳，依 TASK-20261230-031 項目 5）
+- 展示站線報告（性質：展示站／主張者驗證頁，非研究本體，僅存檔對帳）：_30_主張者驗證頁（展示站線）
+- eports/ 27–30 結案報告：_27_五項裁決執行_總覽、27-1_N-2_v2_區域淨空重考、27-2_M1係數接分支、27-3_live重跑與κ根因、27-4_31失敗測試盤點、_28_N2關線與M1驗收、_29_M1部署、_30_主張者驗證頁
+- esults/ 小型結果表：_28_M1新舊機率對照.csv（town/vs30/ML/R/code/p_identity/p_m1v2/delta）
+- specs/2026-12-25_m1_intensity_correction/ Muse 凍結係數入庫：2026-12-27_muse_M1_isotonic係數.json（m1-isotonic-v2，full-data fit on LOEO OOF preds，MAE 0.4311→0.4089；PROVENANCE.md 已追加出處註記；入庫不構成背書）
+- 入庫僅保存研究紀錄；κ=1.4508 凍結不變；任何數字不因入庫而獲背書
