@@ -46,3 +46,9 @@ Xie 的地震預測與地球科學研究精選 repo（私人）。只放程式�
 - esults/ 小型結果表：_28_M1新舊機率對照.csv（town/vs30/ML/R/code/p_identity/p_m1v2/delta）
 - specs/2026-12-25_m1_intensity_correction/ Muse 凍結係數入庫：2026-12-27_muse_M1_isotonic係數.json（m1-isotonic-v2，full-data fit on LOEO OOF preds，MAE 0.4311→0.4089；PROVENANCE.md 已追加出處註記；入庫不構成背書）
 - 入庫僅保存研究紀錄；κ=1.4508 凍結不變；任何數字不因入庫而獲背書
+
+## 內容索引（2026-12-31 第五批上傳，依 TASK-20261230-036 項目 1）
+- 展示站／APP 線報告（性質：展示站與工具鏈結案，非研究本體，僅存檔對帳）：_31-2 主張者頁 entries 介面、_31-4 APP 效能與無障礙、_33-1 APP push、_33-2 Lighthouse 修復與部署、_34 push 修復 commit、_35-1 帳本 v2 部署、_35-2 NVDA 複核（實聽未完成，受權限限制）、_35-3 Lighthouse 修復
+- APP／工具鏈原始量測 JSON：_32-4_lighthouse.json、_33_lighthouse.json、_35-3_lighthouse.json、_35-3_lighthouse_run1/2/3.json
+- reports/ 31–35 結案報告：_31_自動佇列_總覽、31-1 xfail 修復、31-2 entries 介面、31-3 GDMS 增量更新、31-4 APP 效能與無障礙、31-5 research 同步、_32_四項裁決_總覽、32-1 xfail 標記、32-2 GDMS 排程、32-3 parity 修復、32-4 APP 部署與 Lighthouse、_33_APP_push 與 Lighthouse_總覽、33-1、33-2、_34 push 修復 commit、_35-1／_35-2／_35-3
+- 圍欄重申：κ=1.4508 凍結不變；凍結規格 v1/v2 未動；不放原始大資料；入庫僅保存研究紀錄，任何數字不因入庫而獲背書；展示站未因此部署
